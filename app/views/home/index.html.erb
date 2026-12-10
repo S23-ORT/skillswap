@@ -1,0 +1,36 @@
+<div class="p-4 mb-4 bg-light rounded-3">
+  <h1 class="display-6">Welcome to SkillSwap, <%= current_user.name %></h1>
+  <p class="lead mb-0">
+    Offer a skill you can teach, ask for help with a topic, and the Peer Learning Centre will match you with another student.
+  </p>
+</div>
+
+<div class="row g-3">
+  <div class="col-md-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Offer a skill</h5>
+        <p class="card-text">Tell other students what you can teach.</p>
+        <a href="/skill_offers/new" class="btn btn-primary">Offer a skill</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Ask for help</h5>
+        <p class="card-text">Post a topic you need help with.</p>
+        <a href="/help_requests/new" class="btn btn-primary">Ask for help</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">Browse</h5>
+        <p class="card-text">See every offer and open request.</p>
+        <a href="/browse" class="btn btn-outline-primary">Browse</a>
+      </div>
+    </div>
+  </div>
+</div>
